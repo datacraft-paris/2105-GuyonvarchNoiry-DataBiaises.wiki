@@ -1,5 +1,5 @@
 <p align="center">
-<img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Telecom_Paris.png">
+<img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Telecom_ParisTech.png">
 </p>
 
 # Biais des données : symptômes, diagnostics et remèdes
