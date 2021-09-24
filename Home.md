@@ -15,9 +15,10 @@ Il a eu lieu pour la première fois en présentiel et à distance, le 20 mai 202
 
 
 ## Présentation de l'intervenant
-Nathan Noiry est un chercheur en post doctorat à Télécom Paris. Il travaille dans l'équipe de recherche [S2A](https://www.telecom-paris.fr/fr/recherche/laboratoires/laboratoire-traitement-et-communication-de-linformation-ltci/les-equipes-de-recherche/signal-statistique-et-apprentissage-s2a) (Signal, Statistique et Apprentissage), qui fait partie du laboratoire [LTCI](https://www.telecom-paris.fr/fr/recherche/laboratoires/laboratoire-traitement-et-communication-de-linformation-ltci) (Laboratoire de Traitement et Communication de l'Information), au sein de l'[IDS](https://www.telecom-paris.fr/fr/lecole/departements-enseignement-recherche/image-donnees-signal) (département Image, Données, Signal).  
-Sa recherche actuelle se porte sur le Machine Learning, le Deep Learning et le Transfert Learning, avec un intérêt particulier pour l'étude des biais et de l'équité (_fairness_). Sur ces sujets, il travaille en collaboration avec [Idemia](https://www.idemia.com/fr) pour réduire les biais démographiques dans la reconnaissance faciale.  
-Il fait partie du programme de résidence à datacraft.
+Nathan Noiry a réalisé des études de mathématiques à l'ENS de Lyon, puis une thèse dans le domaine des probabilités portant sur les matrices et les graphes aléatoires. Il est aujourd'hui post-doctorant au sein de l'équipe [S2A](https://www.telecom-paris.fr/fr/recherche/laboratoires/laboratoire-traitement-et-communication-de-linformation-ltci/les-equipes-de-recherche/signal-statistique-et-apprentissage-s2a) (Signal, Statistiques et Apprentissage) de Télécom Paris. Ses travaux de recherche se situent à l'interface entre machine learning, statistiques et probabilités, avec un intérêt particulier pour les méthodes de correction des biais des algorithmes. 
+Il fait partie du programme de résidence de datacraft.
+
+Vous pouvez trouver plus d'informations sur Nathan en consultant son site [web](https://noiry.perso.math.cnrs.fr/), où vous pouvez notamment retrouver l'ensemble de ses publications scientifiques, et suivre certains de ses travaux sur son compte [GitHub](https://github.com/NathanNoiry).
 
 
 ## Présentation de l'atelier
