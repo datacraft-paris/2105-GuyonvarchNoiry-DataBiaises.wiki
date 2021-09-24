@@ -1,6 +1,6 @@
 <p align="center">
-<img width="250" alt="logo" src="https://github.com/datacraft-paris/2105-GuyonvarchNoiry-DataBiaises/blob/main/images/Logo_TMP.png">
-<img width="250" alt="logo" src="https://github.com/datacraft-paris/2105-GuyonvarchNoiry-DataBiaises/blob/main/images/bibi.jpg">
+<img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Logo_TMP.png">
+<img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/bibi.jpg">
 </p>
 
 # Biais des données : symptômes, diagnostics et remèdes
