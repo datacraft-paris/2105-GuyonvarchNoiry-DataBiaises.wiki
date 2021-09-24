@@ -1,11 +1,10 @@
 <p align="center">
-<img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Logo_TMP.png">
-<img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/bibi.jpg">
+<img width="250" alt="logo" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/Telecom_Paris.png">
 </p>
 
 # Biais des données : symptômes, diagnostics et remèdes
 
-Cet atelier a été animé par **Nathan Noiry et **Yannick Guyonvarch**, tous deux post-doctorants de **Télécom Paris**.  
+Cet atelier a été animé par **Nathan Noiry** et **Yannick Guyonvarch**, tous deux post-doctorants de **Télécom Paris**.  
 Il a eu lieu pour la première fois en présentiel et à distance, le 20 mai 2021 dans les locaux de datacrat Paris,
 <p align="center"> Sorbonne Center for Artificial Intelligence (SCAI) </p>
 <p align="center"> 4 place Jussieu </p>
