@@ -22,7 +22,9 @@ Vous pouvez trouver plus d'informations sur Nathan en consultant son site [web](
 
 
 ## Présentation de l'atelier
-L’exploitation des données massives a permis de développer des algorithmes d’intelligence artificielle performants dans de nombreux domaines (imagerie médicale, traitement automatique du langage,…). Cependant, cette performance repose de manière cruciale sur la qualité des données utilisées lors de la phase d’apprentissage des algorithmes. La notion de biais des données, qui correspond à une inadéquation entre les données d’entraînement et de test, n’est pas sans conséquence et doit être prise au sérieux. Typiquement, la sous- ou sur-représentation d’une certaine frange de la population peut mener à des prises de décision discriminatoires.
+Cet atelier a donné lieu à un article publié dans la rubrique Binaire du Monde ; vous pouvez le consulter [ici](https://www.lemonde.fr/blog/binaire/2021/03/23/lartisanat-de-la-science-des-donnees-avec-datacraft/).  
+
+L’exploitation des données massives a permis de développer des algorithmes d’intelligence artificielle performants dans de nombreux domaines (imagerie médicale, traitement automatique du langage...). Cependant, cette performance repose de manière cruciale sur la qualité des données utilisées lors de la phase d’apprentissage des algorithmes. La notion de biais des données, qui correspond à une inadéquation entre les données d’entraînement et de test, n’est pas sans conséquence et doit être prise au sérieux. Typiquement, la sous- ou sur-représentation d’une certaine frange de la population peut mener à des prises de décision discriminatoires.
 
 Dans cet exposé, Nathan et Yannick commenceront par éclaircir cette notion de biais qui recouvre différentes réalités.
 Ils poursuivront en expliquant le processus de formation des biais et en donnant quelques outils pour les détecter.
