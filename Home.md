@@ -4,8 +4,8 @@
 
 # Biais des données : symptômes, diagnostics et remèdes
 
-Cet atelier a été animé par **Pavlo Mozharovskyi**, maître de conférence à **Télécom Paris**.  
-Il s'est construit en trois parties, sur septembre et octobre 2021, allant de la théorie à la pratique via l'utilisation de code. Il a été tenu à la fois à distance et en présentiel, dans les locaux de datacrat Paris,
+Cet atelier a été animé par **Nathan Noiry** et **Yannick Guyonvarch**, tous deux post-doctorants de **Télécom Paris**.  
+Il a eu lieu pour la première fois en présentiel et à distance, le 20 mai 2021 dans les locaux de datacrat Paris,
 <p align="center"> Sorbonne Center for Artificial Intelligence (SCAI) </p>
 <p align="center"> 4 place Jussieu </p>
 <p align="center"> 75005 Paris, FRANCE </p>
